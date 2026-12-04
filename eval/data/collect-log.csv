@@ -9,3 +9,4 @@ run_at,runner,source,status,downloaded,fresh,new_domains,rdap_ok,rdap_other,note
 2026-12-01T17:56:18Z,github-actions,phishtank,ok,42194,398,201,172,29,
 2026-12-01T17:56:50Z,github-actions,165,ok,104541,8122,644,431,213,資料月份 11510
 2026-12-02T23:11:11Z,github-actions,phishtank,ok,42160,493,24,0,24,
+2026-12-04T02:24:30Z,github-actions,phishtank,failed,0,0,0,0,0,HTTP 404 cdn.phishtank.com
