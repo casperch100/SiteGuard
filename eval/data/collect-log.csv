@@ -12,3 +12,4 @@ run_at,runner,source,status,downloaded,fresh,new_domains,rdap_ok,rdap_other,note
 2026-12-04T02:24:30Z,github-actions,phishtank,failed,0,0,0,0,0,HTTP 404 cdn.phishtank.com
 2026-12-05T09:36:59Z,github-actions,phishtank,ok,42169,607,34,0,34,
 2026-12-06T09:17:44Z,github-actions,phishtank,ok,42149,525,10,0,10,
+2026-12-07T10:21:07Z,github-actions,phishtank,ok,41959,353,11,0,11,
