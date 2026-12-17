@@ -23,3 +23,4 @@ run_at,runner,source,status,downloaded,fresh,new_domains,rdap_ok,rdap_other,note
 2026-12-15T20:45:39Z,github-actions,phishtank,ok,41883,553,19,0,19,
 2026-12-15T20:50:39Z,github-actions,165,ok,104541,0,457,337,120,資料月份 11510
 2026-12-16T12:46:30Z,github-actions,phishtank,ok,41768,551,3,0,3,
+2026-12-17T07:38:29Z,github-actions,phishtank,ok,41760,613,829,721,108,
