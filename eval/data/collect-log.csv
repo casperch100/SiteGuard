@@ -28,3 +28,4 @@ run_at,runner,source,status,downloaded,fresh,new_domains,rdap_ok,rdap_other,note
 2026-12-19T06:47:41Z,github-actions,phishtank,ok,41563,456,507,459,48,
 2026-12-20T06:55:10Z,github-actions,phishtank,ok,41545,459,518,434,84,
 2026-12-21T07:42:23Z,github-actions,phishtank,ok,41322,355,348,157,191,
+2026-12-22T07:49:22Z,github-actions,phishtank,ok,40989,173,8,8,0,
