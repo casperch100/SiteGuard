@@ -1,17 +1,17 @@
 # SiteGuard 偵測評估報告
 
-> 產生時間：2026-12-30 08:22 UTC　評估範圍：最近 28 天收集的詐騙網域
+> 產生時間：2026-12-31 08:25 UTC　評估範圍：最近 28 天收集的詐騙網域
 
 ## 是否達標
 
 | 指標 | 目標 | 只用規則 | 加上 165 名單 |
 |---|---|---|---|
-| 偵測率（可疑＋危險） | ≥ 50.0% | 43.7% ❌ | 43.7% ❌ |
-| 其中判為「危險」 | — | 16.8% | 16.8% |
+| 偵測率（可疑＋危險） | ≥ 50.0% | 44.1% ❌ | 44.1% ❌ |
+| 其中判為「危險」 | — | 16.7% | 16.7% |
 | 誤判率（正常網站被判可疑或危險） | ≤ 1.0% | 0.0% ✅ | 0.1% ✅ |
 | 誤判率（只看查得到註冊日期的 716 個正常網站） | ≤ 1.0% | 0.1% ✅ | 0.1% ✅ |
 | 誤判率（保留組：調整規則時沒看過的 20503 個熱門網站） | ≤ 1.0% | 0.2% ✅ | 0.2% ✅ |
-| 樣本數 | — | 詐騙 3284／正常 11987 | 詐騙 3284／正常 11987 |
+| 樣本數 | — | 詐騙 3204／正常 11987 | 詐騙 3204／正常 11987 |
 
 兩欄使用**同一批**樣本：收集時仍在線的詐騙網域（PhishTank 等），不含 165 樣本。「只用規則」代表新詐騙網站還沒進任何名單時的表現，是第一階段的主要目標。
 
@@ -19,6 +19,7 @@
 
 | 時間（UTC） | 執行環境 | 來源 | 結果 | 下載筆數 | 近期通報 | 新增網域 | 查到註冊日期 | 備註 |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-31 08:25 | GitHub Actions | phishtank | ✅ 成功 | 39874 | 351 | 103 | 73 |  |
 | 2026-12-30 08:22 | GitHub Actions | phishtank | ✅ 成功 | 39955 | 309 | 127 | 109 |  |
 | 2026-12-29 08:43 | GitHub Actions | phishtank | ✅ 成功 | 40103 | 227 | 171 | 128 |  |
 | 2026-12-28 08:40 | GitHub Actions | phishtank | ✅ 成功 | 39933 | 7 | 3 | 3 |  |
@@ -28,7 +29,6 @@
 | 2026-12-24 07:44 | GitHub Actions | phishtank | ✅ 成功 | 40429 | 24 | 12 | 12 |  |
 | 2026-12-23 07:41 | GitHub Actions | phishtank | ✅ 成功 | 40747 | 59 | 6 | 6 |  |
 | 2026-12-22 07:49 | GitHub Actions | phishtank | ✅ 成功 | 40989 | 173 | 8 | 8 |  |
-| 2026-12-21 07:42 | GitHub Actions | phishtank | ✅ 成功 | 41322 | 355 | 348 | 157 |  |
 
 「近期通報」：PhishTank 是最近 72 小時內通報、已驗證且仍在線的網址數；165 是最新月份新增的網域數。「新增網域」不含之前已收集過的。
 
@@ -36,35 +36,35 @@
 
 | 分組 | 樣本 | 偵測率 | 危險 |
 |---|---|---|---|
-| phishtank | 3284 | 43.7% | 16.8% |
-| 獨立網域 | 2907 | 49.1% | 19.0% |
-| 共用平台子網域 | 377 | 2.1% | 0.0% |
-| 查得到註冊日期 | 2501 | 57.1% | 22.1% |
-| 查不到註冊日期 | 783 | 1.0% | 0.0% |
+| phishtank | 3204 | 44.1% | 16.7% |
+| 獨立網域 | 2828 | 49.7% | 18.9% |
+| 共用平台子網域 | 376 | 2.1% | 0.0% |
+| 查得到註冊日期 | 2442 | 57.6% | 21.9% |
+| 查不到註冊日期 | 762 | 1.0% | 0.0% |
 
 ## 網域年齡（獨立網域，收集當下查詢）
 
-- 查得到註冊日期：2501／2907　（RDAP 狀態：ok 2501、error 98、no_rdap 123、not_found 21、no_date 2、http_403 162）
-- 中位數：17 天
-- 30 天內：51.8%　90 天內：62.4%　一年內：71.7%
+- 查得到註冊日期：2442／2828　（RDAP 狀態：ok 2442、error 91、no_rdap 120、not_found 11、no_date 2、http_403 162）
+- 中位數：20 天
+- 30 天內：52.0%　90 天內：62.9%　一年內：72.3%
 
 ## 漏抓的詐騙網域（範例）
 
-- `account-att-com-c0ccc7.webflow.io`
-- `cita-registro-digital-atgbma-2026.cr-web.workers.dev`
-- `dsgvfssxccsc.weebly.com`
-- `08626436372522.weebly.com`
-- `cloud-speicher-team.storage.googleapis.com`
-- `renovaecopecas.vercel.app`
-- `projeto-bradesco-entrega-final.vercel.app`
-- `stella-pink-nine.vercel.app`
-- `olonadeabiodun44-glitch.github.io`
-- `7658464verifi-gov-br.weebly.com`
-- `alares.vercel.app`
-- `tubular-horse-4bbdfe.netlify.app`
-- `verify-blue-checkmatk.netlify.app`
-- `keen-sundae-dc947c.netlify.app`
-- `lighthearted-banoffee-8c77d0.netlify.app`
+- `att-103830-104993.square.site`
+- `bancol-three.vercel.app`
+- `concave-mercury-608652.framer.app`
+- `comcastbhdj.weebly.com`
+- `onlineepaiy.weebly.com`
+- `xfinity-account-access.weebly.com`
+- `xfinitysigninpages.weebly.com`
+- `solicitudesgnbenlinea.vercel.app`
+- `sympla.vercel.app`
+- `sympla-app.vercel.app`
+- `olx-pagamentos.vercel.app`
+- `simulations-administrator-given-technical.trycloudflare.com`
+- `rich-media-alpha.vercel.app`
+- `mi-agente-bantrab.vercel.app`
+- `atendimentochatacordo.vercel.app`
 
 ## 被誤判的正常網站（共 5 個，列出前 30 個）
 
